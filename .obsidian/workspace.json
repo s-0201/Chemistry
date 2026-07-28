@@ -1,0 +1,195 @@
+{
+  "main": {
+    "id": "9058a186e4239444",
+    "type": "split",
+    "children": [
+      {
+        "id": "7b46672429071ea3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b17fa807979a583a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "07｜熱化學與反應能量.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "07｜熱化學與反應能量"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6fb7e778761dc018",
+    "type": "split",
+    "children": [
+      {
+        "id": "f948247a8689fb8e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f9641530027decf1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "檔案瀏覽器"
+            }
+          },
+          {
+            "id": "c504097a9efc8483",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜尋"
+            }
+          },
+          {
+            "id": "1e2ba9974d7bee67",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "書籤"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "11f01c5e293611e1",
+    "type": "split",
+    "children": [
+      {
+        "id": "feb46648e4110b51",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "63e3d301a94f6af7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "03｜化學式、離子與莫耳.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "03｜化學式、離子與莫耳 的反向連結"
+            }
+          },
+          {
+            "id": "af94c07386e325f5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "03｜化學式、離子與莫耳.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "03｜化學式、離子與莫耳 的對外連結"
+            }
+          },
+          {
+            "id": "f083b9542f36a1c2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "標籤"
+            }
+          },
+          {
+            "id": "4adae6e354b36eb4",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "所有屬性"
+            }
+          },
+          {
+            "id": "98b202e2681b16f7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "03｜化學式、離子與莫耳.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "03｜化學式、離子與莫耳 的大綱"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:開啟快速切換": false,
+      "graph:查看關聯圖": false,
+      "canvas:建立新畫布": false,
+      "daily-notes:開啟今天的每日筆記": false,
+      "templates:插入模板": false,
+      "command-palette:開啟命令面板": false,
+      "bases:建立新的 base": false
+    }
+  },
+  "active": "b17fa807979a583a",
+  "lastOpenFiles": [
+    "06｜高二化學學習路線.md",
+    "05｜鍵結、溶液與酸鹼.md",
+    "03｜化學式、離子與莫耳.md",
+    "02｜原子結構與週期表.md",
+    "01｜學習路線與課綱對照.md",
+    "00｜高一化學先修首頁.md"
+  ]
+}
